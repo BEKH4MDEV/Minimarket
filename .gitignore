@@ -1,0 +1,81 @@
+# Node / Vite
+node_modules/
+public/build/
+public/hot
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Composer
+/vendor/
+/composer.phar
+composer.lock
+.phpunit.result.cache
+
+# Environment
+.env
+.env.backup
+.env.*.local
+.env.local
+.env.testing
+.env.production
+
+# Laravel storage / cache
+/storage/*.key
+/storage/app/*
+!/storage/app/.gitignore
+/storage/framework/*
+!/storage/framework/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# Testing / coverage
+/coverage/
+/reports/
+/.phpunit.cache/
+/coverage.xml
+
+# IDE / editor
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# PHPStorm / VSCode local settings
+/.fleet/
+/.phpstorm.meta.php
+
+# Misc
+/.history/
+/*.bak
+/*.orig
+
+# Ignore IDE helper files
+/.fleet
+/.idea
+/.vscode
+/_ide_helper.php
+/_ide_helper_models.php
+/_ide_helper_meta.php
+/.phpstorm.meta.php
+/.phpunit.result.cache
+/.php_cs.cache
+/.php_cs.dist.cache
+/.phpunit.cache
+/.phpunit.result.cache
